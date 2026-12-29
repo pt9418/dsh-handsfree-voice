@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "免按键语音对话",
+    "description": "免按键语音对话：说话停顿后自动发送，回复完成后自动朗读，开口说话可打断朗读。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

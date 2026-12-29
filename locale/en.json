@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Hands-free voice",
+    "description": "Hands-free voice conversation: speech is sent automatically after you pause, completed replies are read aloud, and speaking interrupts playback.",
+    "detail": "docs/DETAIL.md"
+  }
+}

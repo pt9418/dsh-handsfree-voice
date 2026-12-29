@@ -1,0 +1,57 @@
+{
+  "name": "dsh-handsfree-voice",
+  "version": "0.1.0",
+  "description": "Hands-free voice conversation for DeepSeek Harness: pauses end the utterance and send it, completed replies are read aloud, and speaking interrupts playback.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "homepage": "https://github.com/pt9418/dsh-handsfree-voice#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pt9418/dsh-handsfree-voice.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "voice",
+    "speech",
+    "hands-free",
+    "tts",
+    "stt"
+  ],
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <0.5.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
